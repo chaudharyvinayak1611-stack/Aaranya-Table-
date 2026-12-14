@@ -1,0 +1,1750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore careers at Aaranya Table, a pure vegetarian multi-cuisine restaurant. Grow, learn and belong with us.">
+
+<title>Aaranya Table | Careers</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #536b4e;
+    --dark-green: #293e2d;
+    --light-green: #e8eddf;
+    --cream: #faf6ed;
+    --beige: #eee5d5;
+    --terracotta: #bd795d;
+    --text: #34372e;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.7;
+}
+
+h1, h2, h3, .brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #74776a;
+    max-width: 650px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--terracotta);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--dark-green);
+}
+
+.logo-icon {
+    font-size: 38px;
+}
+
+.brand h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.brand small {
+    font-size: 11px;
+    letter-spacing: 1px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--terracotta);
+}
+
+.nav-button, .btn {
+    background: var(--green);
+    color: white;
+    padding: 12px 23px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.nav-button:hover, .btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    color: var(--dark-green);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+    linear-gradient(90deg, rgba(30,46,30,.86), rgba(30,46,30,.25)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 80px 0;
+}
+
+.hero .eyebrow {
+    color: #e7c9a7;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 7vw, 5.3rem);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e7c9a7;
+    font-style: italic;
+}
+
+.hero p {
+    max-width: 520px;
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #f3eee4;
+}
+
+.hero .btn {
+    background: #f5ead9;
+    color: var(--dark-green);
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background: var(--beige);
+    padding: 27px 0;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.highlight-item {
+    border-right: 1px solid #c9bda9;
+    padding: 5px;
+}
+
+.highlight-item:last-child {
+    border: none;
+}
+
+.highlight-item span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.highlight-item p {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark-green);
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image img {
+    height: 450px;
+    border-radius: 180px 180px 15px 15px;
+}
+
+.about-content h2 {
+    font-size: 40px;
+    color: var(--dark-green);
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    color: #676a5e;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.value-item {
+    background: var(--light-green);
+    padding: 17px;
+    border-radius: 12px;
+}
+
+.value-item h4 {
+    color: var(--dark-green);
+    margin-bottom: 5px;
+}
+
+.value-item p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* VISION */
+
+.vision {
+    background: var(--dark-green);
+    color: white;
+    text-align: center;
+}
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.vision-card {
+    padding: 35px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 18px;
+}
+
+.vision-card h3 {
+    font-size: 29px;
+    color: #e4c9a7;
+    margin-bottom: 15px;
+}
+
+/* FOOD MENU */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+}
+
+.food-card img {
+    height: 210px;
+}
+
+.food-card div {
+    padding: 20px;
+}
+
+.food-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 8px;
+    font-size: 21px;
+}
+
+.food-card p {
+    color: #77796d;
+    font-size: 13px;
+}
+
+/* CULTURE */
+
+.culture {
+    background: var(--light-green);
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.culture-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.culture-card img {
+    height: 230px;
+}
+
+.culture-card div {
+    padding: 22px;
+}
+
+.culture-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.culture-card p {
+    color: #77796d;
+    font-size: 14px;
+}
+
+/* GROWTH */
+
+.growth-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.growth-card {
+    background: var(--beige);
+    padding: 30px 25px;
+    border-radius: 16px;
+}
+
+.growth-card .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.growth-card h3 {
+    font-size: 22px;
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.growth-card p {
+    color: #74776a;
+    font-size: 14px;
+}
+
+/* TESTIMONIALS */
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.testimonial {
+    padding: 28px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.testimonial .quote {
+    color: var(--green);
+    font-size: 35px;
+}
+
+.testimonial p {
+    color: #66695e;
+    font-style: italic;
+    margin: 12px 0 20px;
+    font-size: 14px;
+}
+
+.testimonial h4 {
+    color: var(--dark-green);
+}
+
+.testimonial small {
+    color: #888;
+}
+
+/* BENEFITS */
+
+.benefits {
+    background: var(--light-green);
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.benefit-card {
+    text-align: center;
+    background: white;
+    padding: 25px 15px;
+    border-radius: 14px;
+}
+
+.benefit-card span {
+    font-size: 30px;
+}
+
+.benefit-card h4 {
+    color: var(--dark-green);
+    margin: 10px 0 5px;
+}
+
+.benefit-card p {
+    font-size: 12px;
+    color: #777;
+}
+
+/* JOBS */
+
+.job-search {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.job-search input, .job-search select {
+    padding: 13px 18px;
+    border: 1px solid #d5d5c9;
+    border-radius: 30px;
+    background: white;
+    min-width: 220px;
+    font: inherit;
+}
+
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.job-card {
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    border: 1px solid #e7e4d9;
+    transition: .3s;
+}
+
+.job-card:hover {
+    border-color: var(--green);
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.job-card h3 {
+    font-size: 23px;
+    color: var(--dark-green);
+    margin-bottom: 8px;
+}
+
+.job-meta {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    font-size: 14px;
+    color: #77796d;
+    margin-bottom: 15px;
+}
+
+.job-card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #62655b;
+}
+
+.job-card .btn {
+    font-size: 13px;
+    padding: 10px 20px;
+}
+
+.no-jobs {
+    text-align: center;
+    padding: 25px;
+    display: none;
+}
+
+/* APPLICATION */
+
+.application {
+    background: var(--beige);
+}
+
+.form-container {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 30px rgba(0,0,0,.05);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group.full {
+    grid-column: 1/-1;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #dddccf;
+    border-radius: 8px;
+    padding: 13px;
+    font: inherit;
+    background: #fdfcf8;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-container .btn {
+    width: 100%;
+    padding: 15px;
+}
+
+.form-note {
+    font-size: 12px;
+    color: #777;
+    margin-top: 15px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: var(--green);
+    font-weight: 600;
+    display: none;
+}
+
+/* CTA */
+
+.cta {
+    padding: 75px 20px;
+    background:
+    linear-gradient(rgba(35,57,39,.88),rgba(35,57,39,.88)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85')
+    center/cover;
+    text-align: center;
+    color: white;
+}
+
+.cta h2 {
+    font-size: clamp(2rem,5vw,3.5rem);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #202e23;
+    color: #eae7dd;
+    padding: 55px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+footer h4 {
+    margin-bottom: 15px;
+    color: #e2c6a4;
+}
+
+footer p, footer a {
+    font-size: 13px;
+    color: #c9d0c3;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #526052;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #aeb9aa;
+}
+
+.veg-note {
+    background: #edf1e6;
+    color: var(--dark-green);
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:760px) {
+    .navbar {
+        min-height: 75px;
+    }
+
+    .brand h2 {
+        font-size: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+        background: var(--cream);
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: 0 8px 15px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        padding: 7px;
+    }
+
+    .nav-button {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 520px;
+        background-position: 60% center;
+    }
+
+    .about-grid,
+    .vision-grid,
+    .culture-grid,
+    .growth-grid,
+    .testimonial-grid,
+    .job-list,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .highlight-item:nth-child(2n) {
+        border-right: none;
+    }
+
+    .benefit-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .form-container {
+        padding: 25px 18px;
+    }
+}
+
+@media(max-width:450px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .values {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="navbar container">
+
+<a href="#home" class="brand">
+    <span class="logo-icon">🌿</span>
+    <div>
+        <h2>AARANYA TABLE</h2>
+        <small>Rooted in Nature, Made with Love.</small>
+    </div>
+</a>
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+<div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#culture">Our Culture</a>
+    <a href="#growth">Growth</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#jobs">Careers</a>
+    <a href="#apply" class="nav-button">Apply Now</a>
+</div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<p class="eyebrow">A PLACE TO GROW AND BELONG</p>
+
+<h1>
+Careers at<br>
+<span>Aaranya Table</span>
+</h1>
+
+<p>
+Grow. Learn. Belong.
+
+Be part of a passionate team bringing fresh,
+wholesome and delicious vegetarian food to life.
+Together, let's create beautiful dining experiences.
+</p>
+
+<a href="#jobs" class="btn">Explore Opportunities →</a>
+
+</div>
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<section class="highlights">
+<div class="container highlight-grid">
+
+<div class="highlight-item">
+<span>🌿</span>
+<p>100% Pure Vegetarian</p>
+</div>
+
+<div class="highlight-item">
+<span>🌱</span>
+<p>A Culture of Growth</p>
+</div>
+
+<div class="highlight-item">
+<span>🤝</span>
+<p>Supportive Workplace</p>
+</div>
+
+<div class="highlight-item">
+<span>🏆</span>
+<p>Recognition & Rewards</p>
+</div>
+
+<div class="highlight-item">
+<span>♡</span>
+<p>Work-Life Balance</p>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+<div class="container about-grid">
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
+alt="Elegant restaurant interior">
+</div>
+
+<div class="about-content">
+
+<p class="eyebrow">OUR STORY</p>
+
+<h2>A Little Closer to Nature, A Little More Love on Every Plate.</h2>
+
+<p>
+Welcome to Aaranya Table, a hypothetical pure vegetarian
+multi-cuisine restaurant built around fresh flavours,
+quality ingredients and memorable experiences.
+</p>
+
+<p>
+We bring together the best of Indian, Chinese, Italian
+and Continental vegetarian cuisines under one roof.
+Our mission is to make every dining experience special
+while creating a positive workplace for our people.
+</p>
+
+<p>
+We believe that our employees are our greatest strength.
+Their passion, creativity and dedication help us grow
+every day.
+</p>
+
+<div class="values">
+
+<div class="value-item">
+<h4>🌿 Quality</h4>
+<p>Fresh ingredients and excellent standards.</p>
+</div>
+
+<div class="value-item">
+<h4>♡ Care</h4>
+<p>Respect for customers and employees.</p>
+</div>
+
+<div class="value-item">
+<h4>✨ Innovation</h4>
+<p>Creative food and service experiences.</p>
+</div>
+
+<div class="value-item">
+<h4>🤝 Teamwork</h4>
+<p>Growing and succeeding together.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- VISION & MISSION -->
+
+<section class="section vision">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">WHAT WE BELIEVE</p>
+<h2 style="color:white;">Our Vision & Mission</h2>
+</div>
+
+<div class="vision-grid">
+
+<div class="vision-card">
+<h3>Our Vision</h3>
+<p>
+To become a trusted and preferred vegetarian
+food brand known for quality, innovation,
+customer satisfaction and excellent employee experiences.
+</p>
+</div>
+
+<div class="vision-card">
+<h3>Our Mission</h3>
+<p>
+To serve fresh, delicious and hygienic vegetarian food,
+deliver outstanding customer experiences, encourage
+innovation and create meaningful career opportunities.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MENU -->
+
+<section class="section" id="menu">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">FRESHNESS ON EVERY PLATE</p>
+<h2>Our Vegetarian Cuisines</h2>
+<p>A celebration of flavours from different parts of the world.</p>
+</div>
+
+<div class="menu-grid">
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+alt="Indian vegetarian food">
+<div>
+<h3>Indian Cuisine</h3>
+<p>Traditional thalis, paneer dishes, biryani, breads and more.</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=85"
+alt="Chinese noodles">
+<div>
+<h3>Chinese Cuisine</h3>
+<p>Vegetarian noodles, fried rice, Manchurian and starters.</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85"
+alt="Italian vegetarian pasta">
+<div>
+<h3>Italian Cuisine</h3>
+<p>Fresh pasta, vegetarian pizza, garlic bread and more.</p>
+</div>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=85"
+alt="Continental vegetarian salad">
+<div>
+<h3>Continental Cuisine</h3>
+<p>Fresh salads, sandwiches, burgers and wholesome meals.</p>
+</div>
+</div>
+
+</div>
+
+<div class="veg-note">
+🌿 <strong>Our Promise:</strong> Aaranya Table is a 100% pure vegetarian restaurant.
+All dishes are vegetarian and prepared according to our
+vegetarian kitchen standards.
+</div>
+
+</div>
+</section>
+
+<!-- CULTURE -->
+
+<section class="section culture" id="culture">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">LIFE AT AARANYA TABLE</p>
+<h2>More Than a Workplace – A Family!</h2>
+<p>
+We create an environment where everyone feels valued,
+respected, supported and inspired to grow.
+</p>
+</div>
+
+<div class="culture-grid">
+
+<div class="culture-card">
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=85"
+alt="Professional kitchen">
+<div>
+<h3>Teamwork & Togetherness</h3>
+<p>
+We encourage collaboration between kitchen,
+service, HR and operations teams.
+</p>
+</div>
+</div>
+
+<div class="culture-card">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=85"
+alt="Team gathering">
+<div>
+<h3>Employee Engagement</h3>
+<p>
+From celebrations to team outings, we believe
+in building meaningful relationships.
+</p>
+</div>
+</div>
+
+<div class="culture-card">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85"
+alt="Beautiful restaurant">
+<div>
+<h3>A Positive Environment</h3>
+<p>
+Our workplace promotes respect, creativity,
+communication and mutual support.
+</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GROWTH -->
+
+<section class="section" id="growth">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">YOUR FUTURE MATTERS</p>
+<h2>Grow Your Career With Us</h2>
+<p>
+We invest in our employees through continuous learning,
+mentorship and professional development.
+</p>
+</div>
+
+<div class="growth-grid">
+
+<div class="growth-card">
+<div class="icon">📚</div>
+<h3>Training & Development</h3>
+<p>
+Regular training in food safety, customer service,
+communication, kitchen management and hospitality.
+</p>
+</div>
+
+<div class="growth-card">
+<div class="icon">🌱</div>
+<h3>Career Advancement</h3>
+<p>
+Internal promotions, performance reviews and
+opportunities to take on leadership responsibilities.
+</p>
+</div>
+
+<div class="growth-card">
+<div class="icon">🤝</div>
+<h3>Mentorship</h3>
+<p>
+Experienced team members guide new employees
+and help them develop professional skills.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">OUR PEOPLE, OUR PRIDE</p>
+<h2>What Our Team Says</h2>
+<p>Illustrative employee testimonials for our hypothetical startup.</p>
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+<div class="quote">“</div>
+<p>
+Working at Aaranya Table gives me the opportunity
+to experiment with vegetarian cuisines and showcase
+my creativity. I love our supportive kitchen team.
+</p>
+<h4>Aarav Sharma</h4>
+<small>Head Chef</small>
+</div>
+
+<div class="testimonial">
+<div class="quote">“</div>
+<p>
+The best part of working here is the positive
+environment. Employees are encouraged to learn
+new skills and grow professionally.
+</p>
+<h4>Priya Mehta</h4>
+<small>HR Executive</small>
+</div>
+
+<div class="testimonial">
+<div class="quote">“</div>
+<p>
+I enjoy being part of a team that focuses on
+customer satisfaction. Every day brings new
+challenges and learning opportunities.
+</p>
+<h4>Rahul Verma</h4>
+<small>Operations Executive</small>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="section benefits" id="benefits">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">WE VALUE YOUR EFFORTS</p>
+<h2>Rewards & Benefits</h2>
+<p>
+We appreciate dedication and believe our employees
+deserve recognition and opportunities.
+</p>
+</div>
+
+<div class="benefit-grid">
+
+<div class="benefit-card">
+<span>💰</span>
+<h4>Competitive Salary</h4>
+<p>Fair salary packages and performance incentives.</p>
+</div>
+
+<div class="benefit-card">
+<span>🍽️</span>
+<h4>Staff Meals</h4>
+<p>Complimentary vegetarian meals during eligible shifts.</p>
+</div>
+
+<div class="benefit-card">
+<span>🎁</span>
+<h4>Recognition</h4>
+<p>Employee of the Month and appreciation rewards.</p>
+</div>
+
+<div class="benefit-card">
+<span>📅</span>
+<h4>Paid Leave</h4>
+<p>Leave benefits and weekly offs as per company policy.</p>
+</div>
+
+<div class="benefit-card">
+<span>🎓</span>
+<h4>Skill Development</h4>
+<p>Training and learning opportunities.</p>
+</div>
+
+<div class="benefit-card">
+<span>🎉</span>
+<h4>Celebrations</h4>
+<p>Festival celebrations and employee events.</p>
+</div>
+
+<div class="benefit-card">
+<span>📈</span>
+<h4>Career Growth</h4>
+<p>Promotion and internal advancement opportunities.</p>
+</div>
+
+<div class="benefit-card">
+<span>♡</span>
+<h4>Work-Life Balance</h4>
+<p>Fair scheduling and supportive management.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- JOB OPENINGS -->
+
+<section class="section" id="jobs">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">YOUR NEXT OPPORTUNITY</p>
+<h2>Explore Our Job Openings</h2>
+<p>
+Find a role that matches your skills and passion.
+Let's build something beautiful together.
+</p>
+</div>
+
+<div class="job-search">
+
+<input type="text" id="jobSearch"
+placeholder="Search job title...">
+
+<select id="departmentFilter">
+<option value="">All Departments</option>
+<option value="Management">Management</option>
+<option value="Kitchen">Kitchen</option>
+<option value="Human Resources">Human Resources</option>
+<option value="Marketing">Marketing</option>
+<option value="Quality">Quality Control</option>
+<option value="Operations">Operations</option>
+</select>
+
+</div>
+
+<div class="job-list" id="jobList">
+
+<div class="job-card" data-department="Management">
+<h3>Restaurant Manager</h3>
+<div class="job-meta">Management | Full-Time | 2–5 Years</div>
+<p>Lead daily restaurant operations and ensure excellent dining experiences.</p>
+<ul>
+<li>Manage restaurant staff and daily activities.</li>
+<li>Monitor customer satisfaction.</li>
+<li>Coordinate with kitchen and service teams.</li>
+<li>Manage operational performance.</li>
+</ul>
+<button class="btn apply-job" data-job="Restaurant Manager">Apply Now →</button>
+</div>
+
+<div class="job-card" data-department="Kitchen">
+<h3>Head Chef</h3>
+<div class="job-meta">Kitchen | Full-Time | 2–5 Years</div>
+<p>Lead our kitchen team and create delicious vegetarian dishes.</p>
+<ul>
+<li>Manage vegetarian food preparation.</li>
+<li>Develop menus and new recipes.</li>
+<li>Maintain food safety and hygiene.</li>
+<li>Supervise kitchen employees.</li>
+</ul>
+<button class="btn apply-job" data-job="Head Chef">Apply Now →</button>
+</div>
+
+<div class="job-card" data-department="Human Resources">
+<h3>HR Executive</h3>
+<div class="job-meta">Human Resources | Full-Time | 0–2 Years</div>
+<p>Support recruitment, employee engagement and HR operations.</p>
+<ul>
+<li>Coordinate recruitment and onboarding.</li>
+<li>Maintain employee records.</li>
+<li>Handle employee queries.</li>
+<li>Organise training programmes.</li>
+</ul>
+<button class="btn apply-job" data-job="HR Executive">Apply Now →</button>
+</div>
+
+<div class="job-card" data-department="Marketing">
+<h3>Digital Marketing Executive</h3>
+<div class="job-meta">Marketing | Full-Time | 0–2 Years</div>
+<p>Build our digital presence and promote our vegetarian food brand.</p>
+<ul>
+<li>Manage social media platforms.</li>
+<li>Create marketing campaigns.</li>
+<li>Promote new menu items.</li>
+<li>Analyse campaign performance.</li>
+</ul>
+<button class="btn apply-job" data-job="Digital Marketing Executive">Apply Now →</button>
+</div>
+
+<div class="job-card" data-department="Quality">
+<h3>Food Quality Assurance Executive</h3>
+<div class="job-meta">Quality Control | Full-Time | 1–3 Years</div>
+<p>Maintain high standards of food quality and vegetarian food preparation.</p>
+<ul>
+<li>Inspect food quality and hygiene.</li>
+<li>Monitor food safety procedures.</li>
+<li>Maintain quality documentation.</li>
+<li>Coordinate with kitchen staff.</li>
+</ul>
+<button class="btn apply-job" data-job="Food Quality Assurance Executive">Apply Now →</button>
+</div>
+
+<div class="job-card" data-department="Operations">
+<h3>Restaurant Operations Executive</h3>
+<div class="job-meta">Operations | Full-Time | 0–2 Years</div>
+<p>Coordinate restaurant operations and food delivery services.</p>
+<ul>
+<li>Coordinate online orders.</li>
+<li>Monitor order dispatch.</li>
+<li>Coordinate delivery partners.</li>
+<li>Resolve operational issues.</li>
+</ul>
+<button class="btn apply-job" data-job="Restaurant Operations Executive">Apply Now →</button>
+</div>
+
+</div>
+
+<p class="no-jobs" id="noJobs">No matching positions found. Please try another search.</p>
+
+</div>
+</section>
+
+<!-- APPLICATION FORM -->
+
+<section class="section application" id="apply">
+<div class="container">
+
+<div class="section-heading">
+<p class="eyebrow">TAKE THE FIRST STEP</p>
+<h2>Join Our Team</h2>
+<p>
+Tell us a little about yourself.
+Your journey with Aaranya Table could begin here!
+</p>
+</div>
+
+<div class="form-container">
+
+<form id="applicationForm">
+
+<div class="form-grid">
+
+<div class="form-group">
+<label for="firstName">First Name *</label>
+<input type="text" id="firstName" name="firstName" required>
+</div>
+
+<div class="form-group">
+<label for="lastName">Last Name *</label>
+<input type="text" id="lastName" name="lastName" required>
+</div>
+
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" required>
+</div>
+
+<div class="form-group">
+<label for="phone">Phone Number *</label>
+<input type="tel" id="phone" name="phone"
+pattern="[0-9+() -]{7,18}" required>
+</div>
+
+<div class="form-group">
+<label for="position">Position Applying For *</label>
+<select id="position" name="position" required>
+<option value="">Select a position</option>
+<option>Restaurant Manager</option>
+<option>Head Chef</option>
+<option>HR Executive</option>
+<option>Digital Marketing Executive</option>
+<option>Food Quality Assurance Executive</option>
+<option>Restaurant Operations Executive</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="experience">Work Experience *</label>
+<select id="experience" name="experience" required>
+<option value="">Select experience</option>
+<option>Fresher</option>
+<option>Less than 1 year</option>
+<option>1–2 years</option>
+<option>2–5 years</option>
+<option>5+ years</option>
+</select>
+</div>
+
+<div class="form-group full">
+<label for="education">Educational Qualification *</label>
+<input type="text" id="education" name="education"
+placeholder="Enter your qualification" required>
+</div>
+
+<div class="form-group full">
+<label for="resume">Upload Your Resume (PDF or DOC/DOCX)</label>
+<input type="file" id="resume" name="resume"
+accept=".pdf,.doc,.docx">
+</div>
+
+<div class="form-group full">
+<label for="message">Why would you like to join us?</label>
+<textarea id="message" name="message"
+placeholder="Tell us about yourself and your interests..."></textarea>
+</div>
+
+<div class="form-group full">
+<label>
+<input type="checkbox" required>
+I confirm that the information provided is accurate
+and consent to being contacted regarding this application.
+</label>
+</div>
+
+</div>
+
+<button type="submit" class="btn">Submit Application →</button>
+
+<p class="form-note">
+* Required fields. This demonstration form does not transmit
+your personal information to an HR system. A live website
+needs a secure form backend to receive applications.
+</p>
+
+<div id="formMessage" role="status" aria-live="polite"></div>
+
+</form>
+</div>
+</div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+<div class="container">
+
+<p class="eyebrow">YOUR FUTURE STARTS HERE</p>
+
+<h2>Let's Grow Together!</h2>
+
+<p>
+Be part of a team that believes in good food,
+great people and beautiful experiences.
+</p>
+
+<a href="#jobs" class="btn"
+style="background:#f5ead9;color:#293e2d;">
+Explore Careers →
+</a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+<h3>AARANYA TABLE 🌿</h3>
+<p><em>Rooted in Nature, Made with Love.</em></p>
+<br>
+<p>
+A pure vegetarian multi-cuisine restaurant
+celebrating fresh flavours, quality ingredients
+and memorable dining experiences.
+</p>
+<p style="margin-top:12px;">
+100% Pure Vegetarian
+</p>
+</div>
+
+<div>
+<h4>Quick Links</h4>
+<div class="footer-links">
+<a href="#about">About Us</a>
+<a href="#menu">Our Menu</a>
+<a href="#culture">Our Culture</a>
+<a href="#growth">Growth</a>
+<a href="#benefits">Benefits</a>
+</div>
+</div>
+
+<div>
+<h4>Careers</h4>
+<div class="footer-links">
+<a href="#jobs">Job Openings</a>
+<a href="#apply">Apply Now</a>
+<a href="#about">Our Values</a>
+</div>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 Aaranya Table. All Rights Reserved.
+<br>
+Academic project – Hypothetical restaurant brand.
+</div>
+
+</div>
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+// JOB SEARCH AND FILTER
+
+const searchInput = document.getElementById("jobSearch");
+const departmentFilter = document.getElementById("departmentFilter");
+const jobCards = document.querySelectorAll(".job-card");
+const noJobs = document.getElementById("noJobs");
+
+function filterJobs() {
+
+    const searchText = searchInput.value.toLowerCase();
+    const department = departmentFilter.value;
+
+    let visibleCount = 0;
+
+    jobCards.forEach(card => {
+
+        const title = card.querySelector("h3")
+            .textContent.toLowerCase();
+
+        const description = card.querySelector("p")
+            .textContent.toLowerCase();
+
+        const cardDepartment = card.dataset.department;
+
+        const matchesSearch =
+            title.includes(searchText) ||
+            description.includes(searchText);
+
+        const matchesDepartment =
+            department === "" ||
+            cardDepartment === department;
+
+        if (matchesSearch && matchesDepartment) {
+            card.style.display = "block";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    noJobs.style.display = visibleCount === 0 ? "block" : "none";
+}
+
+searchInput.addEventListener("input", filterJobs);
+departmentFilter.addEventListener("change", filterJobs);
+
+// APPLY BUTTONS
+
+document.querySelectorAll(".apply-job").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const jobTitle = this.dataset.job;
+
+        document.getElementById("position").value = jobTitle;
+
+        document.getElementById("apply").scrollIntoView({
+            behavior: "smooth"
+        });
+
+    });
+
+});
+
+// APPLICATION FORM DEMO
+
+const applicationForm = document.getElementById("applicationForm");
+const formMessage = document.getElementById("formMessage");
+
+applicationForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!applicationForm.reportValidity()) {
+        return;
+    }
+
+    const resume = document.getElementById("resume").files[0];
+
+    if (resume) {
+
+        const allowedExtensions = ["pdf", "doc", "docx"];
+        const extension = resume.name.split(".").pop().toLowerCase();
+
+        if (!allowedExtensions.includes(extension)) {
+            alert("Please upload a PDF, DOC or DOCX resume.");
+            return;
+        }
+
+        if (resume.size > 5 * 1024 * 1024) {
+            alert("Please upload a resume smaller than 5 MB.");
+            return;
+        }
+    }
+
+    formMessage.style.display = "block";
+
+    formMessage.textContent =
+        "Thank you for your interest in Aaranya Table! " +
+        "Your form has passed the demo validation. " +
+        "Connect a secure application backend to receive and process applications.";
+
+    // No personal data is sent or stored by this demo.
+
+    applicationForm.reset();
+
+});
+
+</script>
+
+</body>
+</html>
